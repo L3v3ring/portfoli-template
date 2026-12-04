@@ -1,0 +1,90 @@
+body {
+    background-color: #f3f4f6;
+    color: #1a311f;
+}
+
+header {
+    background-color: #f3f4f6;
+    text-align: center;
+}
+
+header h1 {
+    color: #163d28;
+}
+
+nav li a {
+    color: #163d28;
+}
+
+nav li.current a {
+    background-color: #163d28;
+    color: #ffffff;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+}
+
+.card {
+    background-color: #ffffff;
+}
+
+.card h2 {
+    color: #163d28;
+}
+
+.card p {
+    color: #0e2544;
+}
+
+.center-box {
+    text-align: center;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+}
+
+.project-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.skills-list li {
+    background-color: #122b12;
+    color: #ffffff;
+}
+
+.btn {
+    background-color: #163d28;
+    color: #ffffff;
+}
+
+footer {
+    background-color: #163d28;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer a {
+    color: #f8f0f0;
+}
+nav ul {
+   display: flex;
+   justify-content: center;
+   list-style-type: none;
+}
+nav li a {
+   
+   padding: 3px;
+   margin: 5px;
+   color: #163d28;
+}
+main {
+   width: 90%;
+   max-width: 900px;
+   margin:  auto;
+}
